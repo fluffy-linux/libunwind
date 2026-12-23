@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 platform=$1
 LIBUNWIND=../src/.libs/libunwind.so
 LIBUNWIND_PLAT=../src/.libs/libunwind-$platform.so

@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 
 # This test intends to test the unw_get_proc_name function on binaries without
 # the symbol table but with so called MiniDebuginfo available. In particular,
